@@ -1,1 +1,1 @@
-{"reportName":"CI #105","testRuns":[],"statistic":{"failed":0,"broken":0,"skipped":0,"passed":69,"unknown":0,"total":69},"time":{"start":1797828914401,"stop":1797828914757,"duration":356,"minDuration":1,"maxDuration":9,"sumDuration":191}}
+{"reportName":"CI #106","testRuns":[],"statistic":{"failed":0,"broken":0,"skipped":0,"passed":69,"unknown":0,"total":69},"time":{"start":1797919920743,"stop":1797919921229,"duration":486,"minDuration":2,"maxDuration":13,"sumDuration":272}}
